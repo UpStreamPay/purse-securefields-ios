@@ -109,7 +109,7 @@ jobs:
     # unsigned. That compiler is not the one the jobs above use: Headless Checkout iOS v1.2.0 failed
     # to release on a Swift 6.1 concurrency error that Xcode 26 accepts, because nothing had built
     # with Xcode 16 before the release did.
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 45
     steps:
       - name: Checkout
